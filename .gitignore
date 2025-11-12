@@ -1,0 +1,4 @@
+.vercel
+vercel.json
+backend/
+.__pycache__
